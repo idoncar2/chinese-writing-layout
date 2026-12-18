@@ -101,6 +101,10 @@
 
 ## 安装
 
+### 从 Obsidian 第三方插件目录安装（推荐）
+
+在 Obsidian 打开“设置 → 第三方插件 → 浏览”，搜索 **Chinese Writing Layout**，点击“安装”后启用。
+
 ### 从 GitHub Release 手动安装
 
 1. 前往 [Releases](../../releases) 下载 `chinese-writing-layout-版本号.zip`。
@@ -146,7 +150,7 @@ Chinese Writing Layout is an Obsidian plugin designed for long-form Chinese writ
 
 ### Installation
 
-Install the plugin from the Obsidian Community Plugins directory when it becomes available.
+In Obsidian, go to **Settings → Community plugins → Browse**, search for **Chinese Writing Layout**, then select **Install** and **Enable**.
 
 For manual installation, download the latest release and place these files in:
 
